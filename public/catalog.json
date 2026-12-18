@@ -1,0 +1,771 @@
+[
+  {
+    "id": 301,
+    "category": 2,
+    "brand": "Apple",
+    "name": "iPhone 16 Pro",
+    "price": 529990,
+    "old": 589990,
+    "stock": 6,
+    "spec": [
+      "6.3″ OLED",
+      "256 GB",
+      "48 MP"
+    ],
+    "color": "sand",
+    "kind": "smartphone",
+    "weight": 199,
+    "size": "149.6 × 71.5 × 8.25",
+    "image": "assets/photos/301-1.webp",
+    "gallery": [
+      "assets/photos/301-1.webp",
+      "assets/photos/301-2.webp",
+      "assets/photos/301-3.webp"
+    ],
+    "otherColors": true,
+    "rating": 4.9,
+    "sales": 500,
+    "date": "2026-12-05"
+  },
+  {
+    "id": 302,
+    "category": 4,
+    "brand": "Apple",
+    "name": "AirPods Max",
+    "price": 269990,
+    "old": 319990,
+    "stock": 4,
+    "spec": [
+      "Bluetooth 5.0",
+      "ANC",
+      "20 h"
+    ],
+    "color": "silver",
+    "kind": "phones",
+    "weight": 385,
+    "size": "187.3 × 168.6 × 83.4",
+    "image": "assets/photos/302-1.webp",
+    "gallery": [
+      "assets/photos/302-1.webp",
+      "assets/photos/302-2.webp",
+      "assets/photos/302-3.webp",
+      "assets/photos/302-4.webp",
+      "assets/photos/302-5.webp"
+    ],
+    "otherColors": true,
+    "rating": 4.9,
+    "sales": 471,
+    "date": "2026-12-14"
+  },
+  {
+    "id": 303,
+    "category": 5,
+    "brand": "HUAWEI",
+    "name": "WATCH GT 7 Pro",
+    "price": 199990,
+    "old": 229990,
+    "stock": 5,
+    "spec": [
+      "1.47″ AMOLED",
+      "GPS",
+      "5 ATM"
+    ],
+    "color": "green",
+    "kind": "watch",
+    "weight": 56,
+    "size": "45.6 × 45.6 × 11.25",
+    "image": "assets/photos/303-1.webp",
+    "gallery": [
+      "assets/photos/303-1.webp",
+      "assets/photos/303-2.webp",
+      "assets/photos/303-3.webp",
+      "assets/photos/303-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 5,
+    "sales": 442,
+    "date": "2026-12-07"
+  },
+  {
+    "id": 304,
+    "category": 2,
+    "brand": "Samsung",
+    "name": "Galaxy S25 Ultra",
+    "price": 579990,
+    "old": 649990,
+    "stock": 4,
+    "spec": [
+      "6.9″ AMOLED",
+      "256 GB",
+      "200 MP"
+    ],
+    "color": "blue",
+    "kind": "smartphone",
+    "weight": 218,
+    "size": "162.8 × 77.6 × 8.2",
+    "image": "assets/photos/304-1.webp",
+    "gallery": [
+      "assets/photos/304-1.webp",
+      "assets/photos/304-2.webp",
+      "assets/photos/304-3.webp",
+      "assets/photos/304-4.webp"
+    ],
+    "otherColors": true,
+    "rating": 4.8,
+    "sales": 413,
+    "date": "2026-12-16"
+  },
+  {
+    "id": 78,
+    "category": 1,
+    "brand": "Apple",
+    "name": "MacBook Pro 14″ M1 Pro",
+    "price": 589990,
+    "old": 0,
+    "stock": 3,
+    "spec": [
+      "14.2″ Liquid Retina XDR",
+      "16 GB RAM",
+      "512 GB SSD"
+    ],
+    "color": "gray",
+    "kind": "notebook",
+    "weight": 1600,
+    "size": "312.6 × 221.2 × 15.5",
+    "image": "assets/photos/78-1.webp",
+    "gallery": [
+      "assets/photos/78-1.webp",
+      "assets/photos/78-2.webp",
+      "assets/photos/78-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 384,
+    "date": "2026-12-09"
+  },
+  {
+    "id": 305,
+    "category": 3,
+    "brand": "HUAWEI",
+    "name": "MatePad 11.5 (2025)",
+    "price": 149990,
+    "old": 179990,
+    "stock": 6,
+    "spec": [
+      "11.5″ IPS",
+      "128 GB",
+      "Wi-Fi 6"
+    ],
+    "color": "purple",
+    "kind": "pad",
+    "weight": 515,
+    "size": "262.63 × 177.53 × 6.1",
+    "image": "assets/photos/305-1.webp",
+    "gallery": [
+      "assets/photos/305-1.webp",
+      "assets/photos/305-2.webp",
+      "assets/photos/305-3.webp",
+      "assets/photos/305-4.webp",
+      "assets/photos/305-5.webp"
+    ],
+    "otherColors": true,
+    "rating": 4.7,
+    "sales": 279,
+    "date": "2026-12-02"
+  },
+  {
+    "id": 306,
+    "category": 2,
+    "brand": "Apple",
+    "name": "iPhone 16",
+    "price": 349990,
+    "old": 389990,
+    "stock": 6,
+    "spec": [
+      "6.1″ OLED",
+      "128 GB",
+      "48 MP"
+    ],
+    "color": "blue",
+    "kind": "smartphone",
+    "weight": 170,
+    "size": "147.6 × 71.6 × 7.8",
+    "image": "assets/photos/306-1.webp",
+    "gallery": [
+      "assets/photos/306-1.webp",
+      "assets/photos/306-2.webp",
+      "assets/photos/306-3.webp"
+    ],
+    "otherColors": true,
+    "rating": 4.8,
+    "sales": 270,
+    "date": "2026-12-11"
+  },
+  {
+    "id": 307,
+    "category": 6,
+    "brand": "Xiaomi",
+    "name": "Smart Air Fryer Pro 4L",
+    "price": 44990,
+    "old": 52990,
+    "stock": 9,
+    "spec": [
+      "1600 W",
+      "4 L",
+      "Wi-Fi"
+    ],
+    "color": "white",
+    "kind": "fryer",
+    "weight": 3900,
+    "size": "251 × 335 × 304",
+    "image": "assets/photos/307-1.webp",
+    "gallery": [
+      "assets/photos/307-1.webp",
+      "assets/photos/307-2.webp",
+      "assets/photos/307-3.webp",
+      "assets/photos/307-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 261,
+    "date": "2026-12-04"
+  },
+  {
+    "id": 308,
+    "category": 5,
+    "brand": "HUAWEI",
+    "name": "WATCH GT 6 Pro",
+    "price": 159990,
+    "old": 189990,
+    "stock": 3,
+    "spec": [
+      "1.47″ AMOLED",
+      "GPS",
+      "5 ATM"
+    ],
+    "color": "sand",
+    "kind": "watch",
+    "weight": 55,
+    "size": "45.6 × 45.6 × 11.25",
+    "image": "assets/photos/308-1.webp",
+    "gallery": [
+      "assets/photos/308-1.webp",
+      "assets/photos/308-2.webp",
+      "assets/photos/308-3.webp",
+      "assets/photos/308-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 252,
+    "date": "2026-12-13"
+  },
+  {
+    "id": 309,
+    "category": 2,
+    "brand": "Samsung",
+    "name": "Galaxy S25",
+    "price": 329990,
+    "old": 359990,
+    "stock": 4,
+    "spec": [
+      "6.2″ AMOLED",
+      "256 GB",
+      "50 MP"
+    ],
+    "color": "blue",
+    "kind": "smartphone",
+    "weight": 162,
+    "size": "146.9 × 70.5 × 7.2",
+    "image": "assets/photos/309-1.webp",
+    "gallery": [
+      "assets/photos/309-1.webp",
+      "assets/photos/309-2.webp",
+      "assets/photos/309-3.webp",
+      "assets/photos/309-4.webp"
+    ],
+    "otherColors": true,
+    "rating": 5,
+    "sales": 243,
+    "date": "2026-12-06"
+  },
+  {
+    "id": 159,
+    "category": 3,
+    "brand": "Apple",
+    "name": "iPad mini (6th gen.)",
+    "price": 219990,
+    "old": 249990,
+    "stock": 4,
+    "spec": [
+      "8.3″ IPS",
+      "256 GB",
+      "Wi-Fi 6"
+    ],
+    "color": "sand",
+    "kind": "pad",
+    "weight": 293,
+    "size": "195.4 × 134.8 × 6.3",
+    "image": "assets/photos/159-1.webp",
+    "gallery": [
+      "assets/photos/159-1.webp",
+      "assets/photos/159-2.webp",
+      "assets/photos/159-3.webp",
+      "assets/photos/159-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.8,
+    "sales": 234,
+    "date": "2026-12-15"
+  },
+  {
+    "id": 100,
+    "category": 4,
+    "brand": "Apple",
+    "name": "AirPods 3",
+    "price": 74990,
+    "old": 94990,
+    "stock": 4,
+    "spec": [
+      "IPX4",
+      "Bluetooth 5.0",
+      "30 h"
+    ],
+    "color": "white",
+    "kind": "earbuds",
+    "weight": 38,
+    "size": "46.4 × 54.4 × 21.38",
+    "image": "assets/photos/100-1.webp",
+    "gallery": [
+      "assets/photos/100-1.webp",
+      "assets/photos/100-2.webp",
+      "assets/photos/100-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 225,
+    "date": "2026-12-08"
+  },
+  {
+    "id": 310,
+    "category": 6,
+    "brand": "Xiaomi",
+    "name": "Robot Vacuum S20",
+    "price": 89990,
+    "old": 99990,
+    "stock": 5,
+    "spec": [
+      "5000 Pa",
+      "Wi-Fi",
+      "3200 mAh"
+    ],
+    "color": "white",
+    "kind": "robot",
+    "weight": 3500,
+    "size": "325 × 325 × 98",
+    "image": "assets/photos/310-1.webp",
+    "gallery": [
+      "assets/photos/310-1.webp",
+      "assets/photos/310-2.webp",
+      "assets/photos/310-3.webp",
+      "assets/photos/310-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.7,
+    "sales": 216,
+    "date": "2026-12-01"
+  },
+  {
+    "id": 80,
+    "category": 1,
+    "brand": "HUAWEI",
+    "name": "MateBook X Pro (2018)",
+    "price": 389990,
+    "old": 0,
+    "stock": 3,
+    "spec": [
+      "13.9″ LTPS",
+      "16 GB RAM",
+      "512 GB SSD"
+    ],
+    "color": "gray",
+    "kind": "notebook",
+    "weight": 1330,
+    "size": "304 × 217 × 14.6",
+    "image": "assets/photos/80-1.webp",
+    "gallery": [
+      "assets/photos/80-1.webp",
+      "assets/photos/80-2.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.8,
+    "sales": 207,
+    "date": "2026-12-10"
+  },
+  {
+    "id": 123,
+    "category": 2,
+    "brand": "Apple",
+    "name": "iPhone 13 Pro",
+    "price": 279990,
+    "old": 0,
+    "stock": 3,
+    "spec": [
+      "6.1″ OLED",
+      "256 GB",
+      "12 MP"
+    ],
+    "color": "blue",
+    "kind": "smartphone",
+    "weight": 203,
+    "size": "146.7 × 71.5 × 7.65",
+    "image": "assets/photos/123-1.webp",
+    "gallery": [
+      "assets/photos/123-1.webp",
+      "assets/photos/123-2.webp",
+      "assets/photos/123-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 198,
+    "date": "2026-12-03"
+  },
+  {
+    "id": 79,
+    "category": 1,
+    "brand": "ASUS",
+    "name": "Zenbook Pro Duo UX581",
+    "price": 689990,
+    "old": 0,
+    "stock": 1,
+    "spec": [
+      "15.6″ OLED",
+      "32 GB RAM",
+      "1 TB SSD"
+    ],
+    "color": "blue",
+    "kind": "notebook",
+    "weight": 2500,
+    "size": "359 × 246 × 24",
+    "image": "assets/photos/79-1.webp",
+    "gallery": [
+      "assets/photos/79-1.webp",
+      "assets/photos/79-2.webp",
+      "assets/photos/79-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 189,
+    "date": "2026-12-12"
+  },
+  {
+    "id": 311,
+    "category": 5,
+    "brand": "HUAWEI",
+    "name": "WATCH 6 Pro 46 mm",
+    "price": 249990,
+    "old": 0,
+    "stock": 3,
+    "spec": [
+      "1.5″ LTPO AMOLED",
+      "GPS",
+      "5 ATM"
+    ],
+    "color": "silver",
+    "kind": "watch",
+    "weight": 57,
+    "size": "46.4 × 46.4 × 10.9",
+    "image": "assets/photos/311-1.webp",
+    "gallery": [
+      "assets/photos/311-1.webp",
+      "assets/photos/311-2.webp",
+      "assets/photos/311-3.webp",
+      "assets/photos/311-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 5,
+    "sales": 180,
+    "date": "2026-12-05"
+  },
+  {
+    "id": 160,
+    "category": 3,
+    "brand": "Samsung",
+    "name": "Galaxy Tab S8+",
+    "price": 329990,
+    "old": 0,
+    "stock": 0,
+    "spec": [
+      "12.4″ AMOLED",
+      "256 GB",
+      "5G"
+    ],
+    "color": "gray",
+    "kind": "pad",
+    "weight": 572,
+    "size": "285 × 185 × 5.7",
+    "image": "assets/photos/160-1.webp",
+    "gallery": [
+      "assets/photos/160-1.webp",
+      "assets/photos/160-2.webp",
+      "assets/photos/160-3.webp",
+      "assets/photos/160-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.8,
+    "sales": 171,
+    "date": "2026-12-14"
+  },
+  {
+    "id": 106,
+    "category": 5,
+    "brand": "Apple",
+    "name": "Watch Series 4 44 mm",
+    "price": 79990,
+    "old": 99990,
+    "stock": 4,
+    "spec": [
+      "1.78″ OLED",
+      "GPS",
+      "5 ATM"
+    ],
+    "color": "gold",
+    "kind": "watch",
+    "weight": 48,
+    "size": "44 × 38 × 10.7",
+    "image": "assets/photos/106-1.webp",
+    "gallery": [
+      "assets/photos/106-1.webp",
+      "assets/photos/106-2.webp",
+      "assets/photos/106-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 162,
+    "date": "2026-12-07"
+  },
+  {
+    "id": 312,
+    "category": 6,
+    "brand": "Xiaomi",
+    "name": "Smart Air Purifier 4 Compact",
+    "price": 54990,
+    "old": 59990,
+    "stock": 7,
+    "spec": [
+      "27 W",
+      "230 m³/h",
+      "Wi-Fi"
+    ],
+    "color": "white",
+    "kind": "purifier",
+    "weight": 2200,
+    "size": "220 × 220 × 355",
+    "image": "assets/photos/312-1.webp",
+    "gallery": [
+      "assets/photos/312-1.webp",
+      "assets/photos/312-2.webp",
+      "assets/photos/312-3.webp",
+      "assets/photos/312-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.7,
+    "sales": 153,
+    "date": "2026-12-16"
+  },
+  {
+    "id": 82,
+    "category": 1,
+    "brand": "Dell",
+    "name": "XPS 13 9300",
+    "price": 419990,
+    "old": 0,
+    "stock": 4,
+    "spec": [
+      "13.4″ IPS",
+      "16 GB RAM",
+      "512 GB SSD"
+    ],
+    "color": "silver",
+    "kind": "notebook",
+    "weight": 1200,
+    "size": "295.7 × 198.7 × 14.8",
+    "image": "assets/photos/82-1.webp",
+    "gallery": [
+      "assets/photos/82-1.webp",
+      "assets/photos/82-2.webp",
+      "assets/photos/82-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.8,
+    "sales": 144,
+    "date": "2026-12-09"
+  },
+  {
+    "id": 313,
+    "category": 6,
+    "brand": "Xiaomi",
+    "name": "Smart Kettle 2 Pro",
+    "price": 36990,
+    "old": 41990,
+    "stock": 6,
+    "spec": [
+      "1800 W",
+      "1.7 L",
+      "Wi-Fi"
+    ],
+    "color": "white",
+    "kind": "kettle",
+    "weight": 1200,
+    "size": "273 × 155 × 242",
+    "image": "assets/photos/313-1.webp",
+    "gallery": [
+      "assets/photos/313-1.webp",
+      "assets/photos/313-2.webp",
+      "assets/photos/313-3.webp",
+      "assets/photos/313-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 135,
+    "date": "2026-12-02"
+  },
+  {
+    "id": 104,
+    "category": 5,
+    "brand": "Apple",
+    "name": "5W USB Power Adapter",
+    "price": 9990,
+    "old": 0,
+    "stock": 12,
+    "spec": [
+      "5 W",
+      "USB-A",
+      "5 V"
+    ],
+    "color": "white",
+    "kind": "charger",
+    "weight": 25,
+    "size": "26 × 26 × 45",
+    "image": "assets/photos/104-1.webp",
+    "gallery": [
+      "assets/photos/104-1.webp",
+      "assets/photos/104-2.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 126,
+    "date": "2026-12-11"
+  },
+  {
+    "id": 105,
+    "category": 5,
+    "brand": "Apple",
+    "name": "MagSafe Battery Pack",
+    "price": 38990,
+    "old": 42990,
+    "stock": 6,
+    "spec": [
+      "MagSafe",
+      "Lightning",
+      "7.62 V"
+    ],
+    "color": "white",
+    "kind": "powerbank",
+    "weight": 114,
+    "size": "95.8 × 64.1 × 11.3",
+    "image": "assets/photos/105-1.webp",
+    "gallery": [
+      "assets/photos/105-1.webp",
+      "assets/photos/105-2.webp"
+    ],
+    "otherColors": false,
+    "rating": 5,
+    "sales": 117,
+    "date": "2026-12-04"
+  },
+  {
+    "id": 108,
+    "category": 5,
+    "brand": "Apple",
+    "name": "iPhone 12 Silicone Case with MagSafe",
+    "price": 17990,
+    "old": 22990,
+    "stock": 9,
+    "spec": [
+      "iPhone 12",
+      "iPhone 12 Pro",
+      "MagSafe"
+    ],
+    "color": "plum",
+    "kind": "caseType",
+    "weight": 28,
+    "size": "151 × 75 × 11",
+    "image": "assets/photos/108-1.webp",
+    "gallery": [
+      "assets/photos/108-1.webp",
+      "assets/photos/108-2.webp",
+      "assets/photos/108-3.webp",
+      "assets/photos/108-4.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.8,
+    "sales": 108,
+    "date": "2026-12-13"
+  },
+  {
+    "id": 133,
+    "category": 2,
+    "brand": "Samsung",
+    "name": "Galaxy S10",
+    "price": 119990,
+    "old": 0,
+    "stock": 1,
+    "spec": [
+      "6.1″ AMOLED",
+      "128 GB",
+      "12 MP"
+    ],
+    "color": "black",
+    "kind": "smartphone",
+    "weight": 157,
+    "size": "149.9 × 70.4 × 7.8",
+    "image": "assets/photos/133-1.webp",
+    "gallery": [
+      "assets/photos/133-1.webp",
+      "assets/photos/133-2.webp",
+      "assets/photos/133-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.9,
+    "sales": 99,
+    "date": "2026-12-06"
+  },
+  {
+    "id": 81,
+    "category": 1,
+    "brand": "Lenovo",
+    "name": "Yoga 920",
+    "price": 249990,
+    "old": 0,
+    "stock": 2,
+    "spec": [
+      "13.9″ IPS",
+      "8 GB RAM",
+      "256 GB SSD"
+    ],
+    "color": "gray",
+    "kind": "notebook",
+    "weight": 1370,
+    "size": "323 × 223.5 × 13.95",
+    "image": "assets/photos/81-1.webp",
+    "gallery": [
+      "assets/photos/81-1.webp",
+      "assets/photos/81-2.webp",
+      "assets/photos/81-3.webp"
+    ],
+    "otherColors": false,
+    "rating": 4.7,
+    "sales": 90,
+    "date": "2026-12-15"
+  }
+]
